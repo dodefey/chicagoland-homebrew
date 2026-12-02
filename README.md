@@ -74,6 +74,17 @@ bun run preview
 
 Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
 
+## Events calendar
+
+The `/events` page displays the community Google Calendar in agenda view using
+Chicago time. Organizers can update events in Google Calendar.
+
+Set `NUXT_PUBLIC_EVENTS_CALENDAR_ID` to the Calendar ID from Google Calendar’s
+**Settings → Integrate calendar**. Use a calendar intended for public viewing
+with event details visible to signed-out visitors. For local development, put
+the variable in `.env`. For production, configure it in Amplify before building
+the site. Check `/events` in a signed-out browser after deployment.
+
 ## Deployment
 
 AWS Amplify Hosting serves [chicagolandhomebrew.com](https://chicagolandhomebrew.com/) from the `main` branch. A merge into `main` automatically starts a production deployment.
