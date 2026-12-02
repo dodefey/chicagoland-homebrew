@@ -53,7 +53,9 @@
       <h2 class="text-2xl font-semibold tracking-tight text-slate-900">
         Upcoming events
       </h2>
-      <p class="leading-8 text-slate-700">Event calendar coming soon.</p>
+      <NuxtLink class="text-emerald-800 underline" to="/events">
+        Browse the community events calendar
+      </NuxtLink>
     </section>
 
     <section

@@ -2,6 +2,9 @@
 export default defineNuxtConfig({
   compatibilityDate: "2025-07-15",
   devtools: { enabled: true },
+  runtimeConfig: {
+    public: { eventsCalendarId: process.env.NUXT_PUBLIC_EVENTS_CALENDAR_ID || "" },
+  },
   modules: ["@nuxt/ui"],
   css: ["~/assets/css/main.css"],
 });
